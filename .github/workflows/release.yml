@@ -69,6 +69,7 @@ jobs:
             artifacts/*.zip
             artifacts/*.sha256
           if-no-files-found: error
+          retention-days: 3
 
   macos:
     name: macOS packages
@@ -92,6 +93,7 @@ jobs:
             artifacts/*.dmg
             artifacts/*.sha256
           if-no-files-found: error
+          retention-days: 3
 
   linux:
     name: Linux packages
@@ -124,6 +126,7 @@ jobs:
             artifacts/*.tar.gz
             artifacts/*.sha256
           if-no-files-found: error
+          retention-days: 3
 
   release:
     name: GitHub Release
